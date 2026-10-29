@@ -3,8 +3,7 @@ import java.util.Arrays;
 import java.util.function.Predicate;
 import java.util.function.Consumer;
 
-public class task2 {};
-class task4 { }
+public class task2_AND_4{};
 class Student {
     private String name;
     private String group;
@@ -45,10 +44,10 @@ class Student {
     }
     public static void main(String[] args){
         Student[] students = {
-                new Student("Тарас Подопригора", "УП-251", new int[]{80, 90, 75}),
-                new Student("Анна Коваленко", "УП-251", new int[]{85, 45, 90}),
-                new Student("Микола Годовиченко", "УП-252", new int[]{100, 100, 100}),
-                new Student("Мария Бондаренко", "УП-252", new int[]{50, 55, 90})
+                new Student("Подопригора Тарас", "УП-251", new int[]{80, 90, 75}),
+                new Student("Коваленко Анна", "УП-251", new int[]{85, 45, 90}),
+                new Student("Годовиченко Микола", "УП-252", new int[]{100, 100, 100}),
+                new Student("Бондаренко Мария", "УП-252", new int[]{50, 55, 90})
         };
         Predicate<Student> nd = student -> {
             for (int mark : student.getMarks()) {
@@ -63,8 +62,7 @@ class Student {
             System.out.println(student.getName());
         }
         System.out.println('\n');
-        Consumer<Student> printName =
-                student -> System.out.println(student.getName());
+        Consumer<Student> printName = student -> System.out.println(student.getName());
         forEach(students, printName);
     }
 }
